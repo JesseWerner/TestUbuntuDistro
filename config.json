@@ -1,0 +1,7 @@
+{
+  "base": "ubuntu",
+  "packages": ["vim", "curl", "htop", "git", "net-tools", "openssh-server"],
+  "hostname": "Ubuntu",
+  "locale": "en_US.UTF-8",
+  "timezone": "America/New_York"
+}
